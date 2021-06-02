@@ -1,5 +1,3 @@
-# OCPP.Core Wishlist
-
 What are your wishes for OCPP.Core?
 
 Possible ideas are:
